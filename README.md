@@ -40,7 +40,9 @@ Foi utilizado o dataset público 20 Newsgroups, com as seguintes classes selecio
 ### Criar ambiente virtual
 * ```pyhton -m venv venv```
 * ```venv\Scripts\activate      # Windows```
+
 OU
+
 * ```source venv/bin/activate   # Linux/macOS```
 
 ### Instalar dependências
